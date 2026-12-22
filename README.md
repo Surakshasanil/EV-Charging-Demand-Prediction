@@ -127,7 +127,7 @@ Five tabs, driven by sidebar filters (location, charger type, company, date rang
 ## Setup and run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EV-Charging-Demand-Prediction.git
+git clone https://github.com/SurakshaSanil/EV-Charging-Demand-Prediction.git
 cd EV-Charging-Demand-Prediction
 pip install -r requirements.txt
 python -m streamlit run app.py
@@ -149,4 +149,4 @@ Python, pandas, NumPy, scikit-learn, XGBoost, LightGBM, imbalanced-learn, SHAP, 
 
 ## Author
 
-Your Name
+Suraksha Sanil
